@@ -1,6 +1,0 @@
-body{margin:0;background:#0b0b0b;color:#fff;font-family:Arial}
-header{padding:30px;text-align:center}
-.filters,.cards{display:flex;gap:16px;padding:20px;flex-wrap:wrap}
-select,input,.card{background:#171717;border:1px solid #333;color:#fff;border-radius:12px;padding:12px}
-.card{flex:1;min-width:180px}
-#chart{max-width:1100px;margin:30px auto}
